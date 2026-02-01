@@ -10,6 +10,8 @@ export const getAllCountries = async (req: Request, res: Response) => {
 
   const data = await response.json();
 
+  // res.setHeader('Cache-Control', 'public, max-age=86400');
+
   return res.status(200).send(transformAllCountries(data));
 };
 
